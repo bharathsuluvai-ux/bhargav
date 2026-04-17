@@ -1,1 +1,104 @@
 s venkata ramana
+
+Microsoft Windows [Version 10.0.22000.2538]
+(c) Microsoft Corporation. All rights reserved.
+
+C:\bharath>git init
+Reinitialized existing Git repository in C:/bharath/.git/
+
+C:\bharath>git status
+On branch master
+
+No commits yet
+
+Changes to be committed:
+  (use "git rm --cached <file>..." to unstage)
+        new file:   l.txt
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        ram.txt
+
+
+C:\bharath>git add .
+
+C:\bharath>git add ram.txt
+
+C:\bharath>git commit -m "gdfgd"
+[master (root-commit) 8e1d36b] gdfgd
+ 2 files changed, 3 insertions(+)
+ create mode 100644 l.txt
+ create mode 100644 ram.txt
+
+C:\bharath>git branch
+* master
+
+C:\bharath>git remote add origin https://github.com/bharathsuluvai-ux/bhargav
+
+C:\bharath>git push -u origin master
+info: please complete authentication in your browser...
+Enumerating objects: 4, done.
+Counting objects: 100% (4/4), done.
+Delta compression using up to 4 threads
+Compressing objects: 100% (2/2), done.
+Writing objects: 100% (4/4), 281 bytes | 281.00 KiB/s, done.
+Total 4 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+To https://github.com/bharathsuluvai-ux/bhargav
+ * [new branch]      master -> master
+branch 'master' set up to track 'origin/master'.
+
+C:\bharath>git checkout -b krishna
+Switched to a new branch 'krishna'
+
+C:\bharath>git branch
+* krishna
+  master
+
+C:\bharath>git push --set-upstream origin krishna
+Total 0 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+remote:
+remote: Create a pull request for 'krishna' on GitHub by visiting:
+remote:      https://github.com/bharathsuluvai-ux/bhargav/pull/new/krishna
+remote:
+To https://github.com/bharathsuluvai-ux/bhargav
+ * [new branch]      krishna -> krishna
+branch 'krishna' set up to track 'origin/krishna'.
+
+C:\bharath>git pull
+Already up to date.
+
+C:\bharath>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
